@@ -39,8 +39,8 @@
 
 <!--START_SECTION:waka-->
 
-Total Time: 8 hrs 54 mins
+Total Time: 7 hrs 16 mins
 
-<img src="assets/waka-readme.svg" width="100%" alt="WakaTime coding stats: Other 52.8%, TypeScript 19.1%, Python 6.2%, Markdown 4.4%, Bash 3.9%" />
+<img src="assets/waka-readme.svg" width="100%" alt="WakaTime coding stats: Other 57.8%, TypeScript 15.1%, Python 6.8%, JSON 5.7%, Markdown 4.6%" />
 
 <!--END_SECTION:waka-->
