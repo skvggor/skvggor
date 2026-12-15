@@ -39,8 +39,8 @@
 
 <!--START_SECTION:waka-->
 
-Total Time: 2 hrs 32 mins
+Total Time: 53 mins
 
-<img src="assets/waka-readme.svg" width="100%" alt="WakaTime coding stats: Other 61.3%, Markdown 32.9%, Bash 2.5%, JSON 1.4%, YAML 1.0%" />
+<img src="assets/waka-readme.svg" width="100%" alt="WakaTime coding stats: Other 71.3%, Markdown 24.0%, JSON 3.0%, YAML 1.6%, Docker 0.1%" />
 
 <!--END_SECTION:waka-->
